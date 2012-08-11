@@ -83,7 +83,7 @@ The following paths described below are not mandatory.
 
 `exit`
 
-* Repeat step 9 to create the database **mapigniterdata** (user data)
+* Repeat the previous step to create the database **mapigniterdata** (user data)
 
 * To install **MapIgniter** run the following:
 
