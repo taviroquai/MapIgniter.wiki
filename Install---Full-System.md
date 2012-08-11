@@ -21,7 +21,7 @@ The following paths described below are not mandatory.
 
 ###Part 2 (optional): Installing and configuring the system requirements software
 
-To install **MapServer** and **PostGIS** run the following commands:
+* To install **MapServer** and **PostGIS** run the following commands:
 
 `sudo apt-get update`
 
@@ -49,7 +49,7 @@ To install **MapServer** and **PostGIS** run the following commands:
 
 `exit`
 
-To set the password _postgres_ for the postgres user run:
+* To set the password _postgres_ for the postgres user run:
 
 `sudo -u postgres psql template1`
 
