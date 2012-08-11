@@ -57,6 +57,16 @@ To set the password _postgres_ for the postgres user run:
 
 `\q`
 
+* Activate Apache **mod_rewrite**
+
+`sudo a2enmod rewrite`
+
+`sudo service apache2 restart`
+
+* Make sure that in the configuration file /etc/apache2/sites-available/default give Options or All to allow .htaccess override **AllowOverride**:
+
+`AllowOverride All`
+
 ###Part 3: Install MapIgniter
 
 * To create the database **mapigniter** (application database) run the following commands:
@@ -74,16 +84,6 @@ To set the password _postgres_ for the postgres user run:
 `exit`
 
 * Repeat step 9 to create the database **mapigniterdata** (user data)
-
-* Activate Apache **mod_rewrite**
-
-`sudo a2enmod rewrite`
-
-`sudo service apache2 restart`
-
-* Make sure that in the configuration file /etc/apache2/sites-available/default give Options or All to allow .htaccess override **AllowOverride**:
-
-`AllowOverride All`
 
 * To install **MapIgniter** run the following:
 
