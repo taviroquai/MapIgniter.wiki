@@ -1,6 +1,6 @@
 Welcome to the MapIgniter wiki!
 
-Looking for install? Look at [Installation notes](Install---Full-System)
+Looking for install? Look at [Installation notes](https://github.com/taviroquai/MapIgniter/wiki/Install---Full-System)
 
 **MapIgniter** is a web mapping application; this allows publishing and visualization of geographic information in an internet browser.
 
