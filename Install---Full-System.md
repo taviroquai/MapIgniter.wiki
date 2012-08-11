@@ -113,7 +113,7 @@ To set the password _postgres_ for the postgres user run:
 
 `sudo mv mapigniter/web /var/www`
 
-`sudo mv mapigniter/index.dist.php /var/www`
+`sudo mv mapigniter/index.dist.php /var/www/index.php`
 
 `sudo mv mapigniter/htaccess.dist /var/www/.htaccess`
 
@@ -122,8 +122,6 @@ To set the password _postgres_ for the postgres user run:
 * To configure **MapIgniter** start to copy the distribution files. Contains configuration for this installation only.
 
 `cd ~`
-
-`sudo mv /var/www/index.dist.php /var/www/index.php`
 
 `mv mapigniter/application/config/config.dist.php mapigniter/application/config/config.php`
 
