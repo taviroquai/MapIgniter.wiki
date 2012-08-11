@@ -1,4 +1,3 @@
-
 Virtual Machine Cenario
 =======================
 
@@ -42,7 +41,9 @@ To install **MapServer** and **PostGIS** run the following commands:
 
 `sudo su`
 
-`curl -s https://getcomposer.org/installer | php`
+`wget http://getcomposer.org/installer`
+
+`php installer`
 
 `mv composer.phar /usr/local/bin/composer`
 
@@ -144,7 +145,7 @@ NOTE: you may have to change some parameters in these files, be aware.
 
 `sudo chown -R www-data /var/www/web/data`
 
-* Install third-party packages that are not included
+* Install **third-party packages** that are not included
 
 `cd ~/mapigniter/application/third-party`
 
