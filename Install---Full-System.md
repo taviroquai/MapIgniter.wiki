@@ -105,7 +105,7 @@ To set the password _postgres_ for the postgres user run:
 
 `unzip codeigniter.zip`
 
-`mv CodeIgniter_2.1.2/system mapigniter`
+`cp -R CodeIgniter_2.1.2/system mapigniter`
 
 `rm codeigniter.zip`
 
