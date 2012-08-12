@@ -3,6 +3,8 @@ Virtual Machine Cenario
 
 Some of the instructions described in this scenario may be used for other scenarios such as a personal computer installed with Ubuntu.
 
+Internet connection is required.
+
 The following paths described below are not mandatory.
 
 ### Part 1 (optional): Install the operating system
