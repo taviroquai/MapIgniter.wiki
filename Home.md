@@ -12,4 +12,4 @@ MapIgniter requires 3 great tools in Open Source GIS software: **Postgis**, **Ma
 
 This software does not replace desktop GIS software. All thorough treatment and analysis of geographic information should be made in desktop software; for example: QuantumGIS.
 
-More information on [this wiki](http://marcoafonso.pt/miwiki/doku.php "MapIgniter Wiki").
+More information on [this wiki](http://mapigniter.com "MapIgniter Wiki").
