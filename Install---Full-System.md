@@ -65,7 +65,7 @@ The following paths described below are not mandatory.
 
 `sudo service apache2 restart`
 
-* Make sure that in the configuration file /etc/apache2/sites-available/default give Options or All to allow .htaccess override **AllowOverride**:
+* Make sure that in the configuration file /etc/apache2/sites-available/default give Options or All to allow .htaccess override **AllowOverride** to /var/www:
 
 `AllowOverride All`
 
@@ -147,7 +147,7 @@ NOTE: you may have to change some parameters in these files, be aware.
 
 * Install **third-party packages** that are not included
 
-`cd ~/mapigniter/application/third-party`
+`cd ~/mapigniter/application/third_party`
 
 `composer install`
 
