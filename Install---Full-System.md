@@ -29,7 +29,7 @@ The following paths described below are not mandatory.
 
 `sudo apt-get install python-software-properties`
 
-`sudo add-apt-repository ppa:gwibber-daily/ppa`
+`sudo add-apt-repository ppa:ubuntugis/ppa`
 
 `sudo apt-get update`
 
