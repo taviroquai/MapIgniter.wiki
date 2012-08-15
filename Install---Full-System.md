@@ -23,7 +23,7 @@ The following paths described below are not mandatory.
 
 ###Part 2 (optional): Installing and configuring the system requirements software
 
-* To install **MapServer** and **PostGIS** run the following commands:
+####To install **MapServer** and **PostGIS** run the following commands:
 
 `sudo apt-get update`
 
@@ -51,7 +51,7 @@ The following paths described below are not mandatory.
 
 `exit`
 
-* To set the password _postgres_ for the postgres user run:
+####To set the password _postgres_ for the postgres user run:
 
 `sudo -u postgres psql template1`
 
@@ -59,19 +59,19 @@ The following paths described below are not mandatory.
 
 `\q`
 
-* Activate Apache **mod_rewrite**
+####Activate Apache **mod_rewrite**
 
 `sudo a2enmod rewrite`
 
-`sudo service apache2 restart`
-
-* Make sure that in the configuration file /etc/apache2/sites-available/default give Options or All to allow .htaccess override **AllowOverride** to /var/www:
+#####Make sure that in the configuration file /etc/apache2/sites-available/default give Options or All to allow .htaccess override **AllowOverride** to /var/www:
 
 `AllowOverride All`
 
+`sudo service apache2 restart`
+
 ###Part 3: Install MapIgniter
 
-* To create the database **mapigniter** (application database) run the following commands:
+####To create the database **mapigniter** (application database) run the following commands:
 
 `sudo su postgres`
 
@@ -85,9 +85,9 @@ The following paths described below are not mandatory.
 
 `exit`
 
-* Repeat the previous step to create the database **mapigniterdata** (user data)
+(Repeat the previous step to create the database **mapigniterdata** (user data))
 
-* To install **MapIgniter** run the following:
+####To install **MapIgniter** run the following:
 
 `cd ~`
 
@@ -99,7 +99,7 @@ The following paths described below are not mandatory.
 
 `rm mapigniter.zip`
 
-* To install **CodeIgniter** run the following commands:
+####To install **CodeIgniter** run the following commands:
 
 `cd ~`
 
@@ -111,7 +111,7 @@ The following paths described below are not mandatory.
 
 `rm codeigniter.zip`
 
-* The **web** folder should be moved to /var/www, as the **index.dist.php** and **htaccess.dist**:
+####The **web** folder should be moved to /var/www, as the **index.dist.php** and **htaccess.dist**:
 
 `sudo mv mapigniter/web /var/www`
 
@@ -121,7 +121,7 @@ The following paths described below are not mandatory.
 
 `sudo mv /var/www/index.html /var/www/_index.html`
 
-* To configure **MapIgniter** start to copy the distribution files. Contains configuration for this installation only.
+####To configure **MapIgniter** start to copy the distribution files. Contains configuration for this installation only.
 
 `cd ~`
 
@@ -131,7 +131,7 @@ The following paths described below are not mandatory.
 
 NOTE: you may have to change some parameters in these files, be aware.
 
-* Create the **data** folders and give write permissions to the user **www-data**:
+####Create the **data** folders and give write permissions to the user **www-data**:
 
 `cd ~`
 
@@ -145,7 +145,7 @@ NOTE: you may have to change some parameters in these files, be aware.
 
 `sudo chown -R www-data /var/www/web/data`
 
-* Install **third-party packages** that are not included
+####Install **third-party packages** that are not included
 
 `cd ~/mapigniter/application/third_party`
 
@@ -159,13 +159,13 @@ NOTE: you may have to change some parameters in these files, be aware.
 
 `exit`
 
-* See what is the IP of the virtual machine and open the browser http://ip-virtual-machine
+####See what is the IP of the virtual machine and open the browser http://ip-virtual-machine
 If everything is correct should appear MapIgniter - System Requirements.
 
-* If there are problems, click Reinstall.
+If there are problems, click Reinstall.
 If the installation goes well, click to go to the homepage.
 
-* To enter the administration area, click **Login** and enter your user name **admin** and password **admin**
+####To enter the administration area, click **Login** and enter your user name **admin** and password **admin**
 
 Please report any problems to mafonso333 [at] gmail.com or open an issue in GitHub.
 
