@@ -6,7 +6,7 @@ Looking for install? Look at [Installation notes](https://github.com/taviroquai/
 
 The content management is done in a graphical interface, like any other CMS (Content Management System), creating a new concept: **GeoCMS**.
 
-![MapIgniter Preview](http://marcoafonso.pt/mapigniter/mapigniter_preview.png)
+![MapIgniter Preview](http://mapigniter.com/wiki/_media/mapigniter_ss_15082012.png)
 
 MapIgniter requires 3 great tools in Open Source GIS software: **Postgis**, **MapServer** and **OpenLayers**. **CodeIgniter** is the PHP Framework that interacts between these tools. 
 
