@@ -37,7 +37,7 @@ The following paths described below are not mandatory.
 
 `sudo apt-get install postgresql-9.1-postgis`
 
-`sudo apt-get install php5-pgsql php5-curl php5-gd`
+`sudo apt-get install php5-pgsql php5-curl php5-gd php-apc`
 
 `sudo apt-get install unzip`
 
