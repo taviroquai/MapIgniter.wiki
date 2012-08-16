@@ -28,7 +28,7 @@ Run as superuser
 
 Yes, it will take some time depending on your system...
 
-####See what is the IP of the virtual machine and open the browser http://ip-virtual-machine
+####If there were no problems, open in your browser http://machine-ip/mapigniter
 If everything is correct should appear MapIgniter - System Requirements.
 
 If there are problems, click Reinstall.
