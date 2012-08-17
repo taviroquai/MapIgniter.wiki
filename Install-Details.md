@@ -9,7 +9,7 @@ To install MapIgniter you need the following software:
 * unzip
 * composer
 
-To keep track what [install_mapigniter.sh](http://mapigniter.com/install_mapigniter.sh) do, you will see the following messages:
+##To keep track what [install_mapigniter.sh](http://mapigniter.com/install_mapigniter.sh) do, you will see the following messages
 
 1. Installing MapIgniter (install_mapigniter.sh)
 2. Starting...
@@ -30,4 +30,4 @@ To keep track what [install_mapigniter.sh](http://mapigniter.com/install_mapigni
 17. Installing MapIgniter... (this will download RedBeanPHP, JpGraph, JQueryUI, FancyBox, CKEditor and OpenLayers)
 
 That's it!
-Now open in your browser http://machine-ip/mapigniter and Systems Requirements page should come up :)
+Now open in your browser **http://machine-ip/mapigniter** and **System Requirements page** should come up :)
