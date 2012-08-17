@@ -15,7 +15,7 @@ Run as superuser
 
 Yes, it will take some time depending on your system...
 
-####If there were no problems, open in your browser http://machine-ip/mapigniter
+####If there are no problems, open in your browser http://machine-ip/mapigniter
 If everything is correct should appear MapIgniter - System Requirements.
 
 ####If there are no problems, click Reinstall.
