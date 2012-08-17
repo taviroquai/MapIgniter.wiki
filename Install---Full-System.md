@@ -23,7 +23,7 @@ If the installation goes well, click to go to the homepage.
 
 ####To enter the administration area, click **Login** and enter your user name **admin** and password **admin**
 
-####To see details about this installation go [here](Install-Details)
+####To see details about this installation go to [Install Details](Install-Details)
 
 Please report any problems to mafonso333 [at] gmail.com or open an issue in GitHub.
 
