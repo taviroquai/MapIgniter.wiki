@@ -1,6 +1,6 @@
 # Install Details
 
-To install MapIgniter you need the folloing software:
+To install MapIgniter you need the following software:
 * PostgreSQL
 * Postgis
 * MapServer
@@ -27,7 +27,7 @@ To keep track what [install_mapigniter.sh](http://mapigniter.com/install_mapigni
 14. Restarting Apache2...
 15. Downloading MapIgniter...
 16. Downloading CodeIgniter...
-17. Installing MapIgniter...
+17. Installing MapIgniter... (this will download RedBeanPHP, JpGraph, JQueryUI, FancyBox, CKEditor and OpenLayers)
 
 That's it!
 Now open in your browser http://machine-ip/mapigniter and Systems Requirements page should come up :)
