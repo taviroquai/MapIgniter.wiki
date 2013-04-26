@@ -58,7 +58,7 @@ STEP 5: ADD mapigniter user and databases
 
 STEP 6: INSTALL MAPIGNITER
 
-24. Download Mapigniter from mapigniter.com/mapigniter.zip and extract it
+24. Download Mapigniter from http://mapigniter.com/mapigniter.zip and extract it
 
 25. Move mapigniter folder to c:\ms4w\Apache\htdocs\
 
