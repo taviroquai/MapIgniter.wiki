@@ -100,4 +100,11 @@ STEP 8: Start Mapigniter
 
 32. Now, scroll down and click to go to the Homepage. Done!
 
-NOTE: You may face some errors related to paths
+
+PROBLEMS: If you are facing error 500 from apache, disable PHP APC:
+
+1. edit Update /ms4w/Apache/cgi-bin/php.ini and comment the line extension=php_apc.so
+
+2. restart Apache
+
+3. edit mapigniter/application/controllers/mapserver.php and comment lines 62 to 83 and lines 97,98.
