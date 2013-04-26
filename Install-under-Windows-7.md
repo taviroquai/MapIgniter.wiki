@@ -54,7 +54,7 @@ If comes up the mapserver message (No query information to decode. QUERY_STRING 
 
 22. Create a new database called "mapigniter"
 
-23. Create a new database called "mapigniterdata"
+23. Create a new database called "mapigniterdata", choose from template "template_postgis" and give SELECT permission to public on table **spatial_ref_sys**
 
 ### STEP 6: INSTALL MAPIGNITER
 
