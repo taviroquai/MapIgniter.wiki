@@ -1,7 +1,6 @@
-
 STEP 1: INSTALL MAPSERVER
 
-1. download MS4W .zip package
+1. download MS4W .zip package from http://www.maptools.org/ms4w/
 
 2. unzip and copy the ms4w folder to c:
 
