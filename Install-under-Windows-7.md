@@ -68,7 +68,7 @@ STEP 7. CONFIGURE EVERYTHING!
 
 $system_path = '/ms4w/Apache/htdocs/mapigniter/system';
 
-$application_path = '/ms4w/Apache/htdocs/mapigniter/application';
+$application_folder = '/ms4w/Apache/htdocs/mapigniter/application';
 
 27. Edit mapigniter/application/config/config.php and change the following lines (at the end of file)
 
