@@ -112,4 +112,5 @@ If you are facing error 500 from apache, disable PHP APC for now:
 3. edit mapigniter/application/controllers/mapserver.php and comment lines 62 to 83 and lines 97,98.
 
 To use **import** feature, edit mapigniter/models/database/postgis.php
+
 Enter full path to _psql_ and _shp2pgsql_ on lines 690 and 693
