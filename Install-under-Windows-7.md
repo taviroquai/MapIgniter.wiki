@@ -14,9 +14,9 @@ If comes up the mapserver message (No query information to decode. QUERY_STRING 
 
 STEP 2. Add APC extension to PHP
 
-6. From http://dev.freshsite.pl/php-accelerators/apc.html, download the APC 3.1.9 for PHP 5.4 vc9 (Win7/2008) .dll file
+6. From http://dev.freshsite.pl/php-accelerators/apc.html, download the APC 3.1.9 for PHP 5.4 vc9 (Win7/2008) .zip file
 
-7. Move the file to /ms4w/Apache/php/ext
+7. Extract and move the .dll file to /ms4w/Apache/php/ext
 
 8. Update /ms4w/Apache/cgi-bin/php.ini to include the extension you have just downloaded (verify the correct filename!)
 
