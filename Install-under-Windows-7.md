@@ -105,7 +105,7 @@ $cmd = '/"Program Files"/PostgreSQL/9.2/bin/psql --version';
 
 If you are facing error 500 from apache, disable PHP APC for now:
 
-1. edit Update /ms4w/Apache/cgi-bin/php.ini and comment the line extension=php_apc.so
+1. edit /ms4w/Apache/cgi-bin/php.ini and comment the line extension=php_apc.so
 
 2. restart Apache
 
