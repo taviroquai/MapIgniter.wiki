@@ -54,7 +54,7 @@ If comes up the mapserver message (No query information to decode. QUERY_STRING 
 
 22. Create a new database called "mapigniter"
 
-23. Create a new database called "mapigniterdata", choose from template "template_postgis" and give SELECT permission to public on table **spatial_ref_sys**
+23. Create a new database called "mapigniterdata", choose from template "template_postgis" and give SELECT permission to public on table **spatial_ref_sys**. IMPORTANT: check that _mapigniter_ user can access to geometry_columns view.
 
 ### STEP 6: INSTALL MAPIGNITER
 
@@ -114,3 +114,13 @@ If you are facing error 500 from apache, disable PHP APC for now:
 To use **import** feature, edit mapigniter/models/database/postgis.php
 
 Enter full path to _psql_ and _shp2pgsql_ on lines 690 and 693
+
+On **Postgis 2.0**, edit mapigniter/application/models/database/postgis_model.php
+Remove lines 151 to 155 and add:
+
+    // Drop Geometry Column
+    $sql = "SELECT DropGeometryColumn ('public', '{$table->name}', 'the_geom')";
+    $result = $this->database_model->exec($sql);
+    // Add Geometry Column
+    $sql = "SELECT AddGeometryColumn ('public', '{$table->name}', 'the_geom', {$table->srid}, '{$table->type}', 2)";
+    $result = $this->database_model->exec($sql);
