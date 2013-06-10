@@ -4,22 +4,11 @@ Install Full System
 Internet connection is required.
 This script works on a fresh Ubuntu Server install.
 
-###Use install script
-Download install script from http://mapigniter.com/install_mapigniter.sh
+1. Clone MapIgniter into a apache web folder
+2. Run as superuser `./install.sh`
+3. Open in your browser http://machine-ip/mapigniter
 
-Make it executable with
-`sudo chmod +x install_mapigniter.sh`
-
-Run as superuser
-`sudo ./install_mapigniter.sh`
-
-Yes, it will take some time depending on your system...
-
-####If there are no problems, open in your browser http://machine-ip/mapigniter
-If everything is correct should appear MapIgniter - System Requirements.
-
-####If there are no problems, click Reinstall.
-If the installation goes well, click to go to the homepage.
+If everything is correct should appear MapIgniter System Requirements Installer.
 
 ####To enter the administration area, click **Login** and enter your user name **admin** and password **admin**
 
