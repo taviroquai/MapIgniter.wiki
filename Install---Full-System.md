@@ -2,7 +2,6 @@ Install Full System
 =======================
 
 Internet connection is required.
-This script works on a fresh Ubuntu Server install.
 
 1. Clone MapIgniter into a apache web folder
 2. Run as superuser `./install.sh`
