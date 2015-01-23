@@ -54,6 +54,16 @@ If comes up the mapserver message (No query information to decode. QUERY_STRING 
 
 25. Move mapigniter folder to c:\ms4w\Apache\htdocs\
 
+26. Open command line cmd.exe as administrator
+
+27. cd c:\ms4w
+
+28. run setenv.bat
+
+26. cd c:\ms4w\Apache\htdocs\mapigniter
+
+27. c:\ms4w\tools\php.exe composer.phar install
+
 ### STEP 6: OPEN MAPIGNITER IN BROWSER
 
 26. Open http://localhost/mapigniter
